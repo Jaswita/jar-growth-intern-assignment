@@ -1,0 +1,6 @@
+# assignment data is not included
+*.xlsx
+*.pdf
+outputs/
+__pycache__/
+.ipynb_checkpoints/
